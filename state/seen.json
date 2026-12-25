@@ -82,5 +82,40 @@
     "league": "NBA",
     "status": "RUMOR / UNCONFIRMED",
     "at": "2026-12-24T23:26:16.142084+00:00"
+  },
+  {
+    "url": "02fe2ffe52d56548921ade772217beaafc63809a1c076b32b30fdea2d51ede77",
+    "title": "this date in transactions history the daulton varsho trade",
+    "league": "MLB",
+    "status": "REPORTED / NOT OFFICIALLY CONFIRMED",
+    "at": "2026-12-25T00:05:27.450718+00:00"
+  },
+  {
+    "url": "37caa82a14eb96cabdd8d54172fad9251b9e55d86629bd115eab92b8bac28def",
+    "title": "echl transactions december 9 2026",
+    "league": "ECHL",
+    "status": "OFFICIALLY CONFIRMED",
+    "at": "2026-12-25T00:05:28.882615+00:00"
+  },
+  {
+    "url": "99be5ce0d3d6cbe5de20ab2de36dc190ec945d189fceed2a5a39252e6a432c19",
+    "title": "transfer rumors news pochettino wants man united to sign darwin núñez",
+    "league": "MLB",
+    "status": "RUMOR / UNCONFIRMED",
+    "at": "2026-12-25T00:05:30.499798+00:00"
+  },
+  {
+    "url": "f5e1af51b7a5d94e3470c36139e50777d0eb9494db4c8a108674708a3562d335",
+    "title": "cardinals jeremiyah love activated from ir might return sunday vs saints",
+    "league": "MLB",
+    "status": "RUMOR / UNCONFIRMED",
+    "at": "2026-12-25T00:05:31.795063+00:00"
+  },
+  {
+    "url": "670fdf563f820ecd8dca5aae99720917c10bc0c8e3e9eb08baae395cf2c7018c",
+    "title": "minor nfl transactions 12 24 26",
+    "league": "NFL",
+    "status": "REPORTED / NOT OFFICIALLY CONFIRMED",
+    "at": "2026-12-25T00:05:33.093872+00:00"
   }
 ]
