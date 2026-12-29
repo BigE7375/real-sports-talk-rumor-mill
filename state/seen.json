@@ -488,5 +488,33 @@
     "league": "MLB",
     "status": "RUMOR / UNCONFIRMED",
     "at": "2026-12-29T01:09:32.297491+00:00"
+  },
+  {
+    "url": "cb65aac94c42385c62f90a6dfe9b984279ed1078814bc04bcec66a17d1f4d658",
+    "title": "walker assigned to springfield st louis blues",
+    "league": "NHL",
+    "status": "OFFICIALLY CONFIRMED",
+    "at": "2026-12-29T03:09:08.523300+00:00"
+  },
+  {
+    "url": "ece8ea32f9446f6405aac8b18af8571c7490fd3d37d291157170ffb039f1739f",
+    "title": "mike vrabel says drake maye won t practice this week will patriots qb return in regular season",
+    "league": "NFL",
+    "status": "RUMOR / UNCONFIRMED",
+    "at": "2026-12-29T03:09:09.798428+00:00"
+  },
+  {
+    "url": "65aebb7b263bdee36b57eaadafb5fa783b319fb2ff5b255e4c86024a8559d87c",
+    "title": "nfl transactions monday 12 28",
+    "league": "NFL",
+    "status": "REPORTED / NOT OFFICIALLY CONFIRMED",
+    "at": "2026-12-29T03:09:11.035473+00:00"
+  },
+  {
+    "url": "cc50bee15abfc41b297191a3599a5a37376f010eb98b3e664aaf6d2a799d6cf4",
+    "title": "this day in transactions history diamondbacks acquire luis gonzalez",
+    "league": "MLB",
+    "status": "REPORTED / NOT OFFICIALLY CONFIRMED",
+    "at": "2026-12-29T03:09:12.421166+00:00"
   }
 ]
