@@ -866,5 +866,33 @@
     "league": "NBA",
     "status": "RUMOR / UNCONFIRMED",
     "at": "2026-12-30T23:57:51.148383+00:00"
+  },
+  {
+    "url": "dd9772e49ae8e8a33f9cf42a68544eb961b2a3df2c0dd5918453ca00e255cdf0",
+    "title": "silaev moved to ir edwards recalled transaction new jersey devils",
+    "league": "NHL",
+    "status": "OFFICIALLY CONFIRMED",
+    "at": "2026-12-31T01:54:57.182738+00:00"
+  },
+  {
+    "url": "dd4c832b4efc91b8a9cdeffea56486912d6675e68b6f50d8a67791b57a2782b4",
+    "title": "nfl transactions wednesday 12 30",
+    "league": "NFL",
+    "status": "REPORTED / NOT OFFICIALLY CONFIRMED",
+    "at": "2026-12-31T01:54:58.731335+00:00"
+  },
+  {
+    "url": "5b6871bbd1da7591df443c2e4847466ebd7e7c0ca7044d376361215b38a2ac9d",
+    "title": "dreger details kucherov suspension and possible trade",
+    "league": "NHL",
+    "status": "RUMOR / UNCONFIRMED",
+    "at": "2026-12-31T01:55:00.178421+00:00"
+  },
+  {
+    "url": "235ffe34797c4776b41308e6d7ff9362989dff3deefba81b0c0d20899ef07e65",
+    "title": "max jones clears waivers assigned to ahl",
+    "league": "NHL",
+    "status": "REPORTED / NOT OFFICIALLY CONFIRMED",
+    "at": "2026-12-31T01:55:01.516912+00:00"
   }
 ]
