@@ -1195,5 +1195,26 @@
     "league": "NFL",
     "status": "REPORTED / NOT OFFICIALLY CONFIRMED",
     "at": "2027-01-02T00:11:21.941103+00:00"
+  },
+  {
+    "url": "fe7cabb6a0435083c27b21a4ab77b46eefd4642850561fed62a01a72b8cd9612",
+    "title": "chiefs announce three roster moves",
+    "league": "NFL",
+    "status": "REPORTED / NOT OFFICIALLY CONFIRMED",
+    "at": "2027-01-02T01:20:33.681787+00:00"
+  },
+  {
+    "url": "daacd134e57819782d8a7a5739a214e99d15ef7d17ed565f56b487035a6d2a7c",
+    "title": "seahawks zach charbonnet set to return vs panthers",
+    "league": "NBA",
+    "status": "RUMOR / UNCONFIRMED",
+    "at": "2027-01-02T01:20:35.032881+00:00"
+  },
+  {
+    "url": "ae6d22cc36a15d13bad3709d0346b0e043cb6c4a5b1673ceca9ff0fd0156c4ac",
+    "title": "amir garrett announces retirement",
+    "league": "MLB",
+    "status": "REPORTED / NOT OFFICIALLY CONFIRMED",
+    "at": "2027-01-02T01:20:36.352924+00:00"
   }
 ]
